@@ -1,0 +1,40 @@
+```bash
+# DART BIG O CHEATSHEET 🚀
+
+# O(1) - Constant Time
+list[0]                    # Instant access, same speed always
+
+# O(log n) - Logarithmic  
+binary_search(list, target) # Halves problem each step
+# ↓ Example path: 1000 → 500 → 250 → 125 → ...
+
+# O(n) - Linear
+for (item in list)         # Grows linearly with input
+# 1000 items = 1000 steps
+
+# O(n²) - Quadratic  
+for (x in list):           # Nested loops = squared time
+  for (y in list)          # 1000 items = 1,000,000 steps!
+  
+# O(n log n) - Linearithmic
+merge_sort(list)           # Best sorting algorithms
+# Better than O(n²), worse than O(n)
+
+# O(2ⁿ) - Exponential
+fibonacci(40)              # Explodes quickly - AVOID!
+# 40 calls → over 1 billion operations! 💥
+
+# O(n!) - Factorial
+traveling_salesman()       # Basically impossible
+# 10! = 3,628,800 | 20! = 2.4e+18 😱
+
+# 🎯 RULES SUMMARY:
+# O(2n)     → O(n)      # Drop constants
+# O(a + b)              # Sequential steps
+# O(a * b)              # Nested with different inputs  
+# O(n² + n) → O(n²)     # Keep dominant term
+
+# 🏆 PERFORMANCE RANKING:
+# O(1) → O(log n) → O(n) → O(n log n) → O(n²) → O(2ⁿ) → O(n!)
+#        FASTEST                                   SLOWEST
+```
